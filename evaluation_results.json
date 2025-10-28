@@ -1,0 +1,116 @@
+{
+  "n_samples": 50,
+  "technical_skills": {
+    "precision": 0.06955555555555555,
+    "recall": 0.04833333333333333,
+    "f1_score": 0.05347237076648842,
+    "true_positives": 18,
+    "false_positives": 21,
+    "false_negatives": 72
+  },
+  "soft_skills": {
+    "precision": 0.21,
+    "recall": 0.0741904761904762,
+    "f1_score": 0.10614285714285714,
+    "true_positives": 13,
+    "false_positives": 18,
+    "false_negatives": 125
+  },
+  "responsibilities": {
+    "precision": 0.004,
+    "recall": 0.006666666666666666,
+    "f1_score": 0.005,
+    "true_positives": 1,
+    "false_positives": 193,
+    "false_negatives": 169
+  },
+  "requirements": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "true_positives": 0,
+    "false_positives": 95,
+    "false_negatives": 114
+  },
+  "overall": {
+    "precision": 0.07088888888888889,
+    "recall": 0.03229761904761905,
+    "f1_score": 0.04115380697733639,
+    "true_positives": 32,
+    "false_positives": 327,
+    "false_negatives": 480
+  },
+  "comparison_examples": [
+    {
+      "title": "Business Development Manager, IT Managed Services",
+      "llm_tech_skills": [
+        "managed services sales cycles",
+        "cloud",
+        "on-premise",
+        "hybrid computing",
+        "proven infrastructure"
+      ],
+      "rule_tech_skills": [],
+      "llm_soft_skills": [
+        "communication",
+        "leadership",
+        "teamwork"
+      ],
+      "rule_soft_skills": [
+        "communication"
+      ]
+    },
+    {
+      "title": "Centre Manager ECE",
+      "llm_tech_skills": [],
+      "rule_tech_skills": [],
+      "llm_soft_skills": [
+        "leadership",
+        "communication",
+        "teamwork"
+      ],
+      "rule_soft_skills": [
+        "leadership",
+        "communication"
+      ]
+    },
+    {
+      "title": "Construction Worker",
+      "llm_tech_skills": [],
+      "rule_tech_skills": [],
+      "llm_soft_skills": [
+        "communication",
+        "teamwork"
+      ],
+      "rule_soft_skills": []
+    },
+    {
+      "title": "Intermediate Accountant",
+      "llm_tech_skills": [
+        "financial modeling",
+        "budgeting",
+        "accounting software",
+        "statistical analysis",
+        "data management"
+      ],
+      "rule_tech_skills": [],
+      "llm_soft_skills": [
+        "effective communication",
+        "leadership skills",
+        "teamwork"
+      ],
+      "rule_soft_skills": []
+    },
+    {
+      "title": "Production Labourer",
+      "llm_tech_skills": [],
+      "rule_tech_skills": [],
+      "llm_soft_skills": [
+        "communication",
+        "leadership",
+        "teamwork"
+      ],
+      "rule_soft_skills": []
+    }
+  ]
+}

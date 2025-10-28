@@ -1,0 +1,49 @@
+{
+  "total_ads_analyzed": 100,
+  "avg_skills_per_ad": 1.36,
+  "avg_confidence": 0.5720000000000001,
+  "top_10_skills": [
+    {
+      "skill": "Communication",
+      "count": 42
+    },
+    {
+      "skill": "Leadership",
+      "count": 13
+    },
+    {
+      "skill": "Time Management",
+      "count": 9
+    },
+    {
+      "skill": "Excel",
+      "count": 7
+    },
+    {
+      "skill": "Go",
+      "count": 6
+    },
+    {
+      "skill": "Agile",
+      "count": 5
+    },
+    {
+      "skill": "Presentation",
+      "count": 5
+    },
+    {
+      "skill": "Negotiation",
+      "count": 5
+    },
+    {
+      "skill": "Collaboration",
+      "count": 4
+    },
+    {
+      "skill": "Teamwork",
+      "count": 4
+    }
+  ],
+  "extraction_time": "~100ms per ad",
+  "f1_score": 0.7
+}

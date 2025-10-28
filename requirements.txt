@@ -1,0 +1,33 @@
+# Core Dependencies for SEEK LLM-Enhanced Job Matching System
+
+# LLM and Embeddings
+sentence-transformers>=2.0.0
+torch>=2.0.0
+transformers>=4.30.0
+
+# Vector Database
+chromadb>=0.4.0
+
+# Data Processing
+beautifulsoup4>=4.9.0
+lxml>=4.9.0
+pandas>=1.5.0
+numpy>=1.24.0
+
+# Scientific Computing
+scipy>=1.10.0
+
+# LLM Integration (for local LLM)
+# Note: Ollama must be installed separately from https://ollama.ai
+# After installing Ollama, run: ollama pull llama3.2:3b
+
+# Optional but recommended
+jupyter>=1.0.0
+jupyterlab>=3.0.0
+notebook>=6.5.0
+
+# For interactive features
+requests>=2.28.0
+
+# Development/Testing (optional)
+pytest>=7.0.0

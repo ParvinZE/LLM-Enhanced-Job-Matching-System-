@@ -1,0 +1,58 @@
+[
+  {
+    "job_id": "38915469",
+    "job_title": "Recruitment Consultant",
+    "annotator_id": "Parv",
+    "timestamp": "2025-10-14T23:58:14.949956",
+    "technical_skills": [
+      "Python",
+      "SQL"
+    ],
+    "soft_skills": [
+      "Communication"
+    ],
+    "responsibilities": [
+      "Develop software"
+    ],
+    "requirements": [
+      "3 years experience"
+    ],
+    "education_requirements": [
+      "Bachelor's degree"
+    ],
+    "certifications": [],
+    "experience_level": "Mid",
+    "time_spent_seconds": 71.422643,
+    "notes": "",
+    "difficulty": "easy"
+  },
+  {
+    "job_id": "38934839",
+    "job_title": "Computers Salesperson - Coburg",
+    "annotator_id": "Parvin",
+    "timestamp": "2025-10-27T18:13:42.878031",
+    "technical_skills": [
+      "Python",
+      "SQL"
+    ],
+    "soft_skills": [
+      "Communication"
+    ],
+    "responsibilities": [
+      "Develop software"
+    ],
+    "requirements": [
+      "q"
+    ],
+    "education_requirements": [
+      "Bachelor's degree"
+    ],
+    "certifications": [
+      "q"
+    ],
+    "experience_level": "Mid",
+    "time_spent_seconds": 75.549396,
+    "notes": "",
+    "difficulty": "easy"
+  }
+]
