@@ -93,8 +93,7 @@ jupyter lab SEEK_LLM_Enhanced_System.ipynb
 - **Python 3.8 or higher**
 - **Jupyter Notebook** or **JupyterLab**
 - **Ollama** (for local LLM inference)
-- **8GB RAM minimum** (16GB recommended)
-- **5GB free disk space** (for models and vector database)
+
 
 ### Install All Dependencies
 
